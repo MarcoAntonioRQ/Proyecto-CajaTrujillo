@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homebanking - Caja Trujillo</title>
+    <link rel="stylesheet" href="style-dashboard.css">
+</head>
+<body>
+    <nav class="navbar">
+        <img src="logo-blanco.png" alt="Logo" class="nav-logo">
+        <div class="user-info">
+            <span id="user-email">Cargando...</span>
+            <button id="btn-logout">Cerrar Sesión</button>
+        </div>
+    </nav>
+
+    <main class="dashboard-content">
+        <h1>Bienvenid@ a tu Homebanking</h1>
+        <div class="grid-cards">
+            <div class="card account-card">
+                <h3>Cuenta de Ahorros</h3>
+                <p class="account-number">**** **** 1234</p>
+                <h2 class="balance">S/ 2,450.00</h2>
+            </div>
+            
+            <div class="card action-card">
+                <h3>Acciones rápidas</h3>
+                <button class="btn-action">Transferir dinero</button>
+                <button class="btn-action">Pagar servicios</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>

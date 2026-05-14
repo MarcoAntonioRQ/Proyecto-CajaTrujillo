@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Caja Trujillo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <!-- Lado Izquierdo: Branding -->
+        <section class="brand-side">
+            <div class="brand-content">
+                <div class="logo-container">
+                    <!-- Tu logo de Caja Trujillo va aquí -->
+                    <img src="logo-blanco.png" alt="Caja Trujillo" class="main-logo">
+                </div>
+                
+                <h1 class="welcome-text">Bienvenid@<br>al nuevo<br>Homebanking</h1>
+                
+                <div class="character-container">
+                    <img src="personaje.png" alt="Mascota Caja Trujillo" class="character-img">
+                </div>
+
+                <div class="contact-info">
+                    <p>976 499 555</p>
+                    <p>@CajaTrujilloOficial</p>
+                    <p>soluciones@cajatrujillo.com.pe</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lado Derecho: Formulario -->
+        <section class="login-side">
+            <div class="login-wrapper">
+                <header class="form-header">
+                    <h2>ACCESO A PERSONAS</h2>
+                </header>
+                
+                <form class="login-form">
+                    <!-- Grupo Correo -->
+                    <div class="input-group">
+                        <label for="email">Correo electrónico</label>
+                        <div class="input-wrapper">
+                            <!-- Icono Sobre SVG -->
+                            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <input type="email" id="email" placeholder="usuario@ejemplo.com" required>
+                        </div>
+                    </div>
+
+                    <!-- Grupo Contraseña -->
+                    <div class="input-group">
+                        <label for="password">Contraseña</label>
+                        <div class="input-wrapper">
+                            <!-- Icono Candado SVG -->
+                            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                            <input type="password" id="password" placeholder="••••••••" required>
+                            <!-- Icono Ojo SVG -->
+                            <button type="button" class="view-password-btn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember">
+                        <label for="remember">Recuérdame</label>
+                    </div>
+
+                    <button type="submit" class="btn-submit">INGRESAR</button>
+                    
+                    <div class="form-footer">
+                        <a href="#" class="forgot-link">Genera tu clave de 6 dígitos</a>
+                    </div>
+                </form>
+
+                <footer class="legal-footer">
+                    <p>En caso de bloqueo de tu clave por internet, el titular deberá esperar 24 horas para volver a acceder...</p>
+                </footer>
+            </div>
+        </section>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>

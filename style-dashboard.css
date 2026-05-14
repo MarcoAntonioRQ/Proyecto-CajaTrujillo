@@ -1,0 +1,140 @@
+:root {
+            --primary-red: #e30613;
+            --dark-red: #b3050f;
+            --bg-gray: #f4f7f6;
+            --text-dark: #333;
+            --white: #ffffff;
+            --shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-gray);
+            color: var(--text-dark);
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: var(--primary-red);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--white);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .nav-logo {
+            height: 40px;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        #user-email {
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        #btn-logout {
+            background-color: rgba(255, 255, 255, 0.2);
+            border: 1px solid var(--white);
+            color: var(--white);
+            padding: 6px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        #btn-logout:hover {
+            background-color: var(--white);
+            color: var(--primary-red);
+        }
+
+        /* Main Content */
+        .dashboard-content {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            color: var(--text-dark);
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        /* Card Styles */
+        .card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .account-card {
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--dark-red) 100%);
+            color: var(--white);
+        }
+
+        .account-card h3 {
+            margin: 0;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .account-number {
+            font-family: monospace;
+            font-size: 1.2rem;
+            margin: 15px 0;
+            letter-spacing: 2px;
+        }
+
+        .balance {
+            font-size: 2.5rem;
+            margin: 10px 0 0 0;
+        }
+
+        /* Action Card */
+        .action-card h3 {
+            margin-top: 0;
+            color: var(--primary-red);
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .btn-action {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            border: none;
+            background-color: #f8f9fa;
+            color: var(--text-dark);
+            text-align: left;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            border-left: 4px solid var(--primary-red);
+            transition: background 0.2s;
+        }
+
+        .btn-action:hover {
+            background-color: #f0f0f0;
+        }
